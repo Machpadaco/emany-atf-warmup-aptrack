@@ -25,7 +25,7 @@ app.get("/api/health", (req, res) => {
 
 // API routes
 app.use("/api/auth", require("./routes/authRoutes"));
-// app.use("/api/lists", require("./routes/listRoutes"));
+app.use("/api/lists", require("./routes/listRoutes"));
 // app.use("/api/items", require("./routes/itemRoutes"));
 
 // Serve frontend files

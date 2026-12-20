@@ -1,4 +1,15 @@
+@media (max-width: 992px) {
+  .lists-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
 @media (max-width: 600px) {
   main { padding: 14px 10px 30px; }
   .card { padding: 16px; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .lists-grid { grid-template-columns: 1fr; }
+  button { width: 100%; }
+  .list-actions .btn,
+  .list-actions button { flex: 1; }
 }

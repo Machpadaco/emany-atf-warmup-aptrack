@@ -8,19 +8,45 @@
 </head>
 <body>
   <div id="header"></div>
+
   <main>
     <section class="card">
       <h2 id="welcome">Dashboard</h2>
-      <p class="muted">Lists and workflow items come next step.</p>
+      <p class="muted">Create workflow lists. Each list is an administrative workflow, each item inside is an action or required document.</p>
+      <div id="dashboardStats"></div>
       <button id="logoutBtn" class="btn-danger">Logout</button>
-      <div id="dashboardMessage"></div>
+    </section>
+
+    <section class="card">
+      <h3>Create New Workflow List</h3>
+      <form id="createListForm">
+        <label for="listTitle">List Title</label>
+        <input type="text" id="listTitle" placeholder="e.g. Promotion Documentation" required maxlength="120">
+
+        <label for="listDescription">Description</label>
+        <textarea id="listDescription" placeholder="e.g. Illustrative promotion workflow" maxlength="500"></textarea>
+
+        <button type="submit" id="createListBtn">Create List</button>
+        <div id="listMessage"></div>
+      </form>
+    </section>
+
+    <section>
+      <h3 style="color: var(--navy);">My Workflow Lists</h3>
+      <div id="listsContainer" class="lists-grid"></div>
+      <div id="emptyLists" class="empty-state" style="display:none;">
+        No workflow lists yet. Create your first list above.
+      </div>
     </section>
   </main>
+
   <div id="footer"></div>
 
   <script src="js/config.js"></script>
   <script src="js/api.js"></script>
   <script src="js/components/load-components.js"></script>
+  <script src="js/components/dashboard-stats.js"></script>
+  <script src="js/components/list-card.js"></script>
   <script src="js/pages/dashboard.js"></script>
 </body>
 </html>
