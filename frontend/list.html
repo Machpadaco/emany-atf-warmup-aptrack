@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workflow List — APTrack Workflow Manager</title>
+  <link rel="stylesheet" href="css/pages/list.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main>
+    <p><a href="dashboard.html">&larr; Back to Dashboard</a></p>
+
+    <section class="card" style="margin-top:14px;">
+      <h2 id="listTitle">Loading list...</h2>
+      <p id="listDescription" class="muted"></p>
+      <p id="listMeta" class="list-meta"></p>
+    </section>
+
+    <section class="card">
+      <h3>Add Action / Required Document</h3>
+      <form id="createItemForm">
+        <label for="itemTitle">Item Title</label>
+        <input type="text" id="itemTitle" placeholder="e.g. Upload promotion letter" required maxlength="200">
+
+        <label for="itemNotes">Notes</label>
+        <textarea id="itemNotes" placeholder="e.g. Illustrative document, pending review" maxlength="1000"></textarea>
+
+        <button type="submit" id="createItemBtn">Add Item</button>
+        <div id="itemMessage"></div>
+      </form>
+    </section>
+
+    <section>
+      <h3 style="color: var(--navy);">Actions / Documents</h3>
+      <div id="itemsContainer" class="items-list"></div>
+      <div id="emptyItems" class="empty-state" style="display:none;">
+        No items yet. Add your first action or required document above.
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components/load-components.js"></script>
+  <script src="js/components/item-card.js"></script>
+  <script src="js/pages/list.js"></script>
+</body>
+</html>
