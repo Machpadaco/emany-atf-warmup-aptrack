@@ -1,0 +1,15 @@
+@media (max-width: 992px) {
+  .brand h1 { font-size: 22px; }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .brand h1 { font-size: 20px; }
+  .brand-mark { width: 44px; height: 44px; font-size: 17px; }
+  .header-nav { width: 100%; }
+  .header-nav a { flex: 1; text-align: center; }
+  .header-subtitle { text-align: left; font-size: 13px; }
+}
