@@ -32,7 +32,7 @@ https://github.com/Machpadaco/emany-atf-warmup-aptrack
 
 A test account with illustrative workflow lists containing both done and open items is provided privately in the ATF submission.
 
-Test account email: `TO_BE_FILLED_AFTER_CREATING_JUDGE_ACCOUNT`
+Test account email: Test account email: `test@emany.local`
 
 Please do not use the test account to store real personal or university data.
 
